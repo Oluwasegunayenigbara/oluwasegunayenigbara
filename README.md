@@ -7,7 +7,8 @@ I'm an aspiring and passionate Cybersecurity and Governance, Risk & Compliance (
 
 I am passionate about helping organizations identify, assess, and manage risks while maintaining compliance with relevant regulatory requirements and industry standards. I am continuously developing my knowledge and practical skills to contribute to building secure, compliant, and resilient organizations.
 
-📚 What I'm Currently Learning
+📚 What I'm Currently Learning:
+
 I'm committed to continuous learning and professional development in the following areas:
 Cybersecurity Fundamentals: Information security principles, security controls, threat management, and vulnerability management.
 Governance, Risk & Compliance (GRC): GRC frameworks, policies, procedures, internal controls, and compliance monitoring.
@@ -19,7 +20,8 @@ Information Security: Security governance, access control, data protection, inci
 Third-Party Risk Management: Vendor assessments, due diligence, and third-party compliance monitoring.
 
 🛠️ 
-My Skills & Tools
+My Skills & Tools:
+
 Here are some of the skills and tools I am developing and exploring:
 
 GRC & Risk Management: Risk Assessment, Risk Analysis, Risk Registers, Risk Mitigation, Control Testing, Gap Analysis, and Internal Controls.
@@ -31,7 +33,8 @@ Documentation & Reporting: Risk Assessment Reports, Compliance Reports, Policies
 Productivity & Documentation Tools: Microsoft Excel, Microsoft Word, Microsoft PowerPoint, and Google Workspace.
 Security & GRC Tools: Exploring platforms and tools such as ServiceNow GRC, Archer, Jira, and vulnerability assessment tools.
 
-🎯 My Goals
+🎯 My Goals:
+
 My goal is to become a well-rounded GRC and Cybersecurity Professional, specializing in Governance, Risk Management, Regulatory Compliance, and Anti-Money Laundering.
 
 I aspire to help organizations:
@@ -44,12 +47,13 @@ Conduct effective risk assessments, compliance reviews, and internal audits.
 Promote a strong culture of security awareness, accountability, and ethical business practices.
 I am excited about opportunities to learn, collaborate, contribute to meaningful projects, and grow within the cybersecurity and GRC community.
 
-😊 Fun Fact About Me
+😊 Fun Fact About Me:
+
 I'm naturally curious and enjoy learning how organizations protect their information, manage risks, and stay compliant. I believe that good cybersecurity starts with good governance, and effective risk management is key to building trust.
 
 I'm always eager to learn something new, solve problems, and turn knowledge into practical solutions!
 
-📫 How to Reach Me
+📫 How to Reach Me:
 I'm always open to networking, knowledge sharing, mentorship, and professional opportunities.
 
 LinkedIn: https://www.linkedin.com/in/oluwasegun-ayenigbara-557ab9128 
