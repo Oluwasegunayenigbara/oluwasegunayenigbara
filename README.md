@@ -58,7 +58,9 @@ I'm always open to networking, knowledge sharing, mentorship, and professional o
 
 LinkedIn: https://www.linkedin.com/in/oluwasegun-ayenigbara-557ab9128 
 Email: oluwasegunayenigbara@gmail.com
-GitHub: You're already here! Feel free to explore my repositories and projects.
+GitHub: https://github.com/Oluwasegunayenigbara 
+
+You're already here! Feel free to explore my repositories and projects.
 
 ⭐ Thanks for visiting my profile!
 
